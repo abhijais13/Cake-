@@ -1,0 +1,6 @@
+{
+  "name": "Poonam Cake",
+  "description": "Bakery, cake shop, and snack store POS with barcode scanner, delivery reminders, expense log, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
